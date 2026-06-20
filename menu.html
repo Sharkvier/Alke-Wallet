@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Javier Shark Arriagada ">
+    <meta name="description" content="Aplicación curso JavaScript">
+    <meta name="keywords" content="html,css,javascript, diseño web">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+
+    <title>Alke Wallet - Menú principal</title>
+</head>
+
+<body class="pantalla-app pantalla-interna">
+
+    <div class="app-shell">
+        <nav class="nav-lateral sombra-suave">
+            <a href="menu.html" class="activo"><i class="fa-solid fa-house"></i><span>Inicio</span></a>
+            <a href="transactions.html"><i class="fa-solid fa-chart-column"></i><span>Movimientos</span></a>
+            <a href="deposit.html"><i class="fa-solid fa-plus-circle"></i><span>Depositar</span></a>
+            <a href="sendmoney.html"><i class="fa-solid fa-paper-plane"></i><span>Enviar</span></a>
+            <a href="index.html" class="logoutBtn"><i class="fa-solid fa-right-from-bracket"></i><span>Salir</span></a>
+        </nav>
+
+        <div class="contenido-app">
+            <header class="hero-wallet sombra-suave">
+                <div class="topbar-wallet">
+                    <div class="avatar-usuario">J</div>
+                    <div class="saludo-usuario">
+                        <small>Hola, Javier</small>
+                        <span>Bienvenido a tu billetera</span>
+                    </div>
+                </div>
+
+                <div class="bloque-balance text-center">
+                    <p class="texto-claro mb-1">Saldo disponible</p>
+                    <h1 id="balanceMenu">$60.000</h1>
+                </div>
+            </header>
+
+            <main class="contenido-wallet">
+                <div class="row">
+                    <div class="col-12 col-lg-8">
+                        <section class="atajos-wallet sombra-suave">
+                            <a href="deposit.html" class="item-atajo text-decoration-none">
+                                <span><i class="fa-solid fa-plus"></i></span>
+                                <small>Depositar</small>
+                            </a>
+                            <a href="sendmoney.html" class="item-atajo text-decoration-none">
+                                <span><i class="fa-solid fa-paper-plane"></i></span>
+                                <small>Transferir</small>
+                            </a>
+                            <a href="transactions.html" class="item-atajo text-decoration-none">
+                                <span><i class="fa-solid fa-clock-rotate-left"></i></span>
+                                <small>Historial</small>
+                            </a>
+                        </section>
+
+                        <section class="panel-resumen sombra-suave mt-4">
+                            <h3 class="titulo-seccion">Resumen general</h3>
+                            <p class="texto-sobre-titulo mb-3">Desde aquí puedes revisar el estado actual de tu wallet.
+                            </p>
+
+                            <div class="resumen-item">
+                                <span>Saldo actual</span>
+                                <strong id="saldoResumen">$60.000</strong>
+                            </div>
+                            <div class="resumen-item">
+                                <span>Contactos agendados</span>
+                                <strong id="cantidadContactos">0</strong>
+                            </div>
+                            <div class="resumen-item">
+                                <span>Movimientos registrados</span>
+                                <strong id="cantidadMovimientos">0</strong>
+                            </div>
+                        </section>
+                    </div>
+
+                    <div class="col-12 col-lg-4 mt-4 mt-lg-0">
+                        <section class="promo-wallet sombra-suave">
+                            <small class="texto-claro d-block">Tu billetera digital</small>
+                            <h3>Todo en un solo lugar</h3>
+                            <p class="mb-0">Consulta tu saldo, deposita fondos, envía dinero y revisa tus movimientos
+                                recientes.</p>
+                        </section>
+                    </div>
+                </div>
+            </main>
+
+            <footer class="footer-wallet">
+                <div class="container py-4">
+                    <div class="footer-wallet-contenido">
+                        <div class="footer-centro">
+                            <h5 class="mb-1">Alke Wallet</h5>
+                            <p class="mb-0">by Javier Shark 2026</p>
+                        </div>
+
+                        <div class="footer-derecha">
+                            <span class="footer-icono"><i class="fa-brands fa-js"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <nav class="nav-inferior sombra-suave">
+        <a href="menu.html" class="activo"><i class="fa-solid fa-house"></i><span>Inicio</span></a>
+        <a href="transactions.html"><i class="fa-solid fa-chart-column"></i><span>Mov.</span></a>
+        <a href="deposit.html"><i class="fa-solid fa-plus-circle"></i><span>Abonar</span></a>
+        <a href="sendmoney.html"><i class="fa-solid fa-paper-plane"></i><span>Enviar</span></a>
+    </nav>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Javier Shark Arriagada ">
+    <meta name="description" content="Aplicación curso JavaScript">
+    <meta name="keywords" content="html,css,javascript, diseño web">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+
+    <title>Alke Wallet - Movimientos</title>
+</head>
+
+<body class="pantalla-app pantalla-interna">
+
+    <div class="app-shell">
+        <nav class="nav-lateral sombra-suave">
+            <a href="menu.html"><i class="fa-solid fa-house"></i><span>Inicio</span></a>
+            <a href="transactions.html" class="activo"><i
+                    class="fa-solid fa-chart-column"></i><span>Movimientos</span></a>
+            <a href="deposit.html"><i class="fa-solid fa-plus-circle"></i><span>Depositar</span></a>
+            <a href="sendmoney.html"><i class="fa-solid fa-paper-plane"></i><span>Enviar</span></a>
+            <a href="index.html" class="logoutBtn"><i class="fa-solid fa-right-from-bracket"></i><span>Salir</span></a>
+        </nav>
+
+        <div class="contenido-app">
+            <header class="cabecera-simple sombra-suave">
+                <div class="d-flex justify-content-between align-items-center">
+                    <a href="menu.html" class="icono-superior"><i class="fa-solid fa-arrow-left"></i></a>
+                    <h1 class="titulo-cabecera mb-0">Movimientos</h1>
+                    <span class="icono-superior icono-vacio"></span>
+                </div>
+            </header>
+
+            <main class="contenido-wallet">
+                <section class="tarjeta-principal sombra-suave">
+                    <div class="d-flex justify-content-between align-items-center mb-3 flex-wrap">
+                        <div>
+                            <small class="texto-sobre-titulo d-block">Balance total</small>
+                            <h2 id="balanceTransactions" class="monto-principal">$60.000</h2>
+                        </div>
+                        <span class="chip-filtro mt-2 mt-md-0">Últimos movimientos</span>
+                    </div>
+
+                    <div id="listaMovimientos" class="lista-movimientos"></div>
+                </section>
+            </main>
+
+            <footer class="footer-wallet">
+                <div class="container py-4">
+                    <div class="footer-wallet-contenido">
+                        <div class="footer-centro">
+                            <h5 class="mb-1">Alke Wallet</h5>
+                            <p class="mb-0">by Javier Shark 2026</p>
+                        </div>
+
+                        <div class="footer-derecha">
+                            <span class="footer-icono"><i class="fa-brands fa-js"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </div>
+
+    <nav class="nav-inferior sombra-suave">
+        <a href="menu.html"><i class="fa-solid fa-house"></i><span>Inicio</span></a>
+        <a href="transactions.html" class="activo"><i class="fa-solid fa-chart-column"></i><span>Mov.</span></a>
+        <a href="deposit.html"><i class="fa-solid fa-plus-circle"></i><span>Abonar</span></a>
+        <a href="sendmoney.html"><i class="fa-solid fa-paper-plane"></i><span>Enviar</span></a>
+    </nav>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>
